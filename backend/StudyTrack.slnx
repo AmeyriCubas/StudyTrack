@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="StudyTrack.API/StudyTrack.API.csproj" />
+  <Project Path="StudyTrack.Application/StudyTrack.Application.csproj" />
+  <Project Path="StudyTrack.Domain/StudyTrack.Domain.csproj" />
+  <Project Path="StudyTrack.Infrastructure/StudyTrack.Infrastructure.csproj" />
+</Solution>
